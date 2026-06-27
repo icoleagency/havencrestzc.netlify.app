@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pricing — Havencrest</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@300..600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/global.css" />
+<link rel="stylesheet" href="css/pricing.css" />
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"></span>
+      <span class="brand-word">Havencrest</span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="properties.html">Properties</a>
+      <a href="features.html">Features</a>
+      <a href="pricing.html" class="active">Pricing</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="#" class="btn btn-ink">Get started</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<section class="pricing-hero">
+  <div class="container">
+    <span class="eyebrow">Pricing</span>
+    <h1>Simple plans for <em>serious</em> portfolios.</h1>
+    <p>One transparent fee per door. No setup costs. No surprise add-ons. Cancel any time without penalty — your data is always yours to export.</p>
+    <div class="billing-toggle" id="billingToggle">
+      <button class="active" data-billing="monthly">Monthly</button>
+      <button data-billing="annual">Annual <span class="save-pill">Save 20%</span></button>
+    </div>
+  </div>
+</section>
+
+<section class="plans-section">
+  <div class="container">
+    <div class="plans-grid">
+
+      <div class="plan reveal">
+        <div class="plan-name">Solo</div>
+        <div class="plan-desc">For owners managing one to five doors themselves.</div>
+        <div class="plan-price">
+          <span class="amount" data-monthly="19" data-annual="15">$19</span>
+          <span class="unit">/ door / mo</span>
+        </div>
+        <div class="plan-billed" id="billed-solo">Billed monthly</div>
+        <a href="#" class="plan-cta">Start free trial</a>
+        <ul class="plan-features">
+          <li>Up to 5 active properties</li>
+          <li>Unlimited rental listings</li>
+          <li>Tenant maintenance portal</li>
+          <li>Rent payment tracking</li>
+          <li>Basic screening reports</li>
+          <li>Email support</li>
+        </ul>
+      </div>
+
+      <div class="plan featured reveal">
+        <div class="plan-badge">Most chosen</div>
+        <div class="plan-name">Operator</div>
+        <div class="plan-desc">For active landlords scaling beyond a single building.</div>
+        <div class="plan-price">
+          <span class="amount" data-monthly="29" data-annual="23">$29</span>
+          <span class="unit">/ door / mo</span>
+        </div>
+        <div class="plan-billed" id="billed-operator">Billed monthly</div>
+        <a href="#" class="plan-cta">Start free trial</a>
+        <ul class="plan-features">
+          <li>Up to 50 active properties</li>
+          <li>Premium listing syndication</li>
+          <li>Full screening &amp; e-leasing</li>
+          <li>Automated rent collection</li>
+          <li>Maintenance vendor network</li>
+          <li>Owner Protection coverage</li>
+          <li>Priority phone &amp; chat support</li>
+        </ul>
+      </div>
+
+      <div class="plan reveal">
+        <div class="plan-name">Portfolio</div>
+        <div class="plan-desc">For property managers and multi-asset operators.</div>
+        <div class="plan-price">
+          <span class="amount" data-monthly="49" data-annual="39">$49</span>
+          <span class="unit">/ door / mo</span>
+        </div>
+        <div class="plan-billed" id="billed-portfolio">Billed monthly</div>
+        <a href="#" class="plan-cta">Talk to sales</a>
+        <ul class="plan-features">
+          <li>Unlimited properties</li>
+          <li>Multi-owner / multi-entity</li>
+          <li>Advanced screening analytics</li>
+          <li>Custom lease templates</li>
+          <li>Dedicated account manager</li>
+          <li>Premium Owner Protection</li>
+          <li>API access &amp; integrations</li>
+          <li>SOC 2 reporting</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="compare-section">
+  <div class="container">
+    <div class="compare-head reveal">
+      <h2>Compare <em>plans</em>.</h2>
+      <p>Every plan includes the essentials. The differences come in scale, automation, and protection.</p>
+    </div>
+
+    <div class="reveal" style="overflow-x:auto;">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Solo</th>
+            <th class="col-featured">Operator</th>
+            <th>Portfolio</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Active properties</td>
+            <td>Up to 5</td>
+            <td class="col-featured">Up to 50</td>
+            <td>Unlimited</td>
+          </tr>
+          <tr>
+            <td>Rental advertisement syndication</td>
+            <td><span class="check">✓</span></td>
+            <td class="col-featured"><span class="check">✓</span> Premium</td>
+            <td><span class="check">✓</span> Premium</td>
+          </tr>
+          <tr>
+            <td>Tenant maintenance portal</td>
+            <td><span class="check">✓</span></td>
+            <td class="col-featured"><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+          </tr>
+          <tr>
+            <td>Screening reports</td>
+            <td>Basic</td>
+            <td class="col-featured">Full</td>
+            <td>Full + Analytics</td>
+          </tr>
+          <tr>
+            <td>Online rent collection</td>
+            <td><span class="check">✓</span></td>
+            <td class="col-featured"><span class="check">✓</span> Auto</td>
+            <td><span class="check">✓</span> Auto</td>
+          </tr>
+          <tr>
+            <td>Owner Protection coverage</td>
+            <td><span class="dash">—</span></td>
+            <td class="col-featured"><span class="check">✓</span></td>
+            <td><span class="check">✓</span> Premium</td>
+          </tr>
+          <tr>
+            <td>Vendor network &amp; dispatch</td>
+            <td><span class="dash">—</span></td>
+            <td class="col-featured"><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+          </tr>
+          <tr>
+            <td>Multi-owner accounting</td>
+            <td><span class="dash">—</span></td>
+            <td class="col-featured"><span class="dash">—</span></td>
+            <td><span class="check">✓</span></td>
+          </tr>
+          <tr>
+            <td>API access</td>
+            <td><span class="dash">—</span></td>
+            <td class="col-featured"><span class="dash">—</span></td>
+            <td><span class="check">✓</span></td>
+          </tr>
+          <tr>
+            <td>Support</td>
+            <td>Email</td>
+            <td class="col-featured">Priority phone &amp; chat</td>
+            <td>Dedicated manager</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="faq-section">
+  <div class="container">
+    <div class="faq-grid">
+      <div class="faq-head reveal">
+        <h2>Frequently <em>asked</em>.</h2>
+        <p>Still curious? Reach the team at hello@havencrest.com — we usually reply within a few hours during business days.</p>
+      </div>
+      <ul class="faq-list reveal" id="faqList">
+
+        <li class="faq-item">
+          <div class="faq-q">Is there a setup fee?
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-a">No. Every plan includes onboarding, data import from your existing system, and white-glove training for your team. You only pay the monthly per-door rate.</div>
+        </li>
+
+        <li class="faq-item">
+          <div class="faq-q">What counts as an "active" property?
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-a">A property is counted as active when it has a tenant under lease or is being actively marketed. Vacant off-market properties don't count toward your door total.</div>
+        </li>
+
+        <li class="faq-item">
+          <div class="faq-q">How does Owner Protection actually work?
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-a">Owner Protection is included on Operator and Portfolio plans. It covers lost rent during eviction, screening guarantees, and a legal review service for lease disputes. Premium tier on Portfolio adds malicious damage coverage up to $10,000.</div>
+        </li>
+
+        <li class="faq-item">
+          <div class="faq-q">Can I switch plans later?
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-a">Yes — upgrade or downgrade at any time. We prorate the difference automatically. There's no penalty for changing plans, and your data stays exactly where you left it.</div>
+        </li>
+
+        <li class="faq-item">
+          <div class="faq-q">Do tenants pay to use Havencrest?
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-a">Never. The tenant portal, maintenance requests, and rent payments are free for renters. ACH payments are free; card payments carry a standard 2.9% processing fee, which can be passed to the tenant or absorbed by the owner.</div>
+        </li>
+
+        <li class="faq-item">
+          <div class="faq-q">What if I have over 200 doors?
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-a">Larger portfolios qualify for enterprise pricing with volume discounts, custom SLAs, and white-label options. Reach out and we'll put together a proposal within 48 hours.</div>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container cta-band-inner reveal">
+    <h2>Ready to see your portfolio <em>operate</em> itself?</h2>
+    <p>Start with a free 14-day trial. No card required.</p>
+    <div class="cta-row">
+      <a href="#" class="btn btn-accent">Start free trial</a>
+      <a href="features.html" class="btn btn-ghost">Explore features</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark"></span>
+      <span class="brand-word">Havencrest</span>
+      <p class="footer-tag">Property management for people who care about how things look — and how they run.</p>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <h4>Product</h4>
+        <a href="features.html">Features</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="properties.html">Listings</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#">About</a>
+        <a href="#">Customers</a>
+        <a href="#">Careers</a>
+        <a href="#">Press</a>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <a href="#">Help center</a>
+        <a href="#">Status</a>
+        <a href="#">Contact</a>
+        <a href="#">Privacy</a>
+      </div>
+    </div>
+  </div>
+  <div class="container footer-base">
+    <span>© 2026 Havencrest, Inc.</span>
+    <span>Made with care.</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  // Pricing-specific: billing toggle + FAQ accordion
+  const toggle = document.getElementById('billingToggle');
+  const amounts = document.querySelectorAll('.plan-price .amount');
+  const billLabels = ['billed-solo','billed-operator','billed-portfolio'];
+  toggle.addEventListener('click', (e) => {
+    const btn = e.target.closest('button');
+    if (!btn) return;
+    [...toggle.children].forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const mode = btn.dataset.billing;
+    amounts.forEach(a => {
+      a.textContent = '$' + (mode === 'annual' ? a.dataset.annual : a.dataset.monthly);
+    });
+    billLabels.forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.textContent = mode === 'annual' ? 'Billed annually' : 'Billed monthly';
+    });
+  });
+
+  document.getElementById('faqList').addEventListener('click', (e) => {
+    const item = e.target.closest('.faq-item');
+    if (!item) return;
+    item.classList.toggle('open');
+    const tog = item.querySelector('.faq-toggle');
+    tog.textContent = item.classList.contains('open') ? '×' : '+';
+  });
+</script>
+</body>
+</html>

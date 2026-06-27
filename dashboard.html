@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard — Havencrest</title>
+<link rel="stylesheet" href="css/global.css">
+<link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body class="dash-body">
+
+<div class="dash">
+
+  <!-- SIDEBAR -->
+  <aside class="dash-side">
+    <div class="dash-brand">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M3 11.5L12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-7h-6v7H4a1 1 0 0 1-1-1V11.5z"/>
+      </svg>
+      <span>Havencrest</span>
+    </div>
+
+    <div class="dash-nav-group">
+      <span class="dash-nav-label">Workspace</span>
+      <nav class="dash-nav">
+        <a href="#" class="dash-nav-item active" data-view="overview">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="11" y="3" width="6" height="6" rx="1"/><rect x="3" y="11" width="6" height="6" rx="1"/><rect x="11" y="11" width="6" height="6" rx="1"/></svg>
+          Overview
+        </a>
+        <a href="#" class="dash-nav-item" data-view="properties">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l7-6 7 6v8a1 1 0 0 1-1 1h-4v-5h-4v5H4a1 1 0 0 1-1-1V9z"/></svg>
+          Properties
+          <span class="nav-badge">24</span>
+        </a>
+        <a href="#" class="dash-nav-item" data-view="listings">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="10" cy="10" r="7"/><path d="M3 10h14M10 3a11 11 0 0 1 0 14M10 3a11 11 0 0 0 0 14"/></svg>
+          Listings
+        </a>
+        <a href="#" class="dash-nav-item" data-view="tenants">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="10" cy="7" r="3"/><path d="M3 17c0-3.5 3-6 7-6s7 2.5 7 6"/></svg>
+          Tenants
+        </a>
+        <a href="#" class="dash-nav-item" data-view="payments">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="5" width="16" height="11" rx="1.5"/><path d="M2 9h16"/></svg>
+          Payments
+        </a>
+        <a href="#" class="dash-nav-item" data-view="maintenance">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 4l3 3-9 9-3 1 1-3 8-10z"/></svg>
+          Maintenance
+          <span class="nav-badge nav-badge-warn">3</span>
+        </a>
+        <a href="#" class="dash-nav-item" data-view="leasing">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="3" width="12" height="14" rx="1"/><path d="M7 7h6M7 10h6M7 13h4"/></svg>
+          Screening &amp; Leases
+        </a>
+      </nav>
+    </div>
+
+    <div class="dash-nav-group">
+      <span class="dash-nav-label">Protect</span>
+      <nav class="dash-nav">
+        <a href="#" class="dash-nav-item">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10 3l7 3v5c0 4-3 7-7 8-4-1-7-4-7-8V6l7-3z"/></svg>
+          Owner protection
+        </a>
+        <a href="#" class="dash-nav-item">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 5h14v10H3z"/><path d="M3 5l7 6 7-6"/></svg>
+          Messages
+        </a>
+        <a href="#" class="dash-nav-item">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="14" height="13" rx="1"/><path d="M3 8h14M7 2v4M13 2v4"/></svg>
+          Calendar
+        </a>
+      </nav>
+    </div>
+
+    <div class="dash-user">
+      <div class="dash-avatar">XM</div>
+      <div>
+        <strong>Xavier Miller</strong>
+        <span>Icole Agency</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="dash-main">
+
+    <!-- TOPBAR -->
+    <header class="dash-top">
+      <div class="dash-top-l">
+        <div class="dash-search">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="9" r="6"/><path d="m17 17-3.5-3.5"/></svg>
+          <input type="text" placeholder="Search properties, tenants, payments…">
+          <span class="dash-kbd">⌘K</span>
+        </div>
+      </div>
+      <div class="dash-top-r">
+        <button class="icon-btn" aria-label="Notifications">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 8a5 5 0 0 1 10 0v3l2 3H3l2-3V8z"/><path d="M8 16a2 2 0 0 0 4 0"/></svg>
+          <span class="notif-dot"></span>
+        </button>
+        <button class="btn btn-primary btn-sm">+ Add property</button>
+      </div>
+    </header>
+
+    <!-- VIEW: OVERVIEW -->
+    <div class="dash-view active" id="view-overview">
+      <div class="dash-greeting">
+        <span class="eyebrow">Friday, June 26</span>
+        <h2>Good afternoon, Xavier.</h2>
+        <p class="lede">Here's what's happening across your 24 units today.</p>
+      </div>
+
+      <!-- KPI ROW -->
+      <div class="kpi-row">
+        <div class="kpi-card">
+          <div class="kpi-label">Collected this month</div>
+          <div class="kpi-value">$487,200</div>
+          <div class="kpi-delta delta-up">↑ 12.4% <span>vs last month</span></div>
+          <svg class="kpi-spark" viewBox="0 0 100 30" preserveAspectRatio="none">
+            <polyline points="0,20 12,18 24,22 36,15 48,17 60,10 72,12 84,6 100,8" fill="none" stroke="var(--accent)" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Occupancy</div>
+          <div class="kpi-value">95.8<span class="kpi-unit">%</span></div>
+          <div class="kpi-delta delta-up">↑ 2.1% <span>23 of 24 units</span></div>
+          <svg class="kpi-spark" viewBox="0 0 100 30" preserveAspectRatio="none">
+            <polyline points="0,18 12,15 24,17 36,12 48,14 60,11 72,9 84,7 100,6" fill="none" stroke="var(--accent)" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Open maintenance</div>
+          <div class="kpi-value">3</div>
+          <div class="kpi-delta delta-flat">→ 1 urgent <span>2 in progress</span></div>
+          <svg class="kpi-spark" viewBox="0 0 100 30" preserveAspectRatio="none">
+            <polyline points="0,10 12,14 24,12 36,16 48,13 60,15 72,10 84,12 100,8" fill="none" stroke="var(--accent)" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Active applications</div>
+          <div class="kpi-value">8</div>
+          <div class="kpi-delta delta-up">↑ 3 <span>this week</span></div>
+          <svg class="kpi-spark" viewBox="0 0 100 30" preserveAspectRatio="none">
+            <polyline points="0,22 12,20 24,18 36,16 48,12 60,14 72,10 84,8 100,5" fill="none" stroke="var(--accent)" stroke-width="1.5"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- TWO COL -->
+      <div class="dash-cols">
+        <!-- LEFT: Revenue chart -->
+        <div class="card card-lg">
+          <div class="card-head">
+            <div>
+              <span class="eyebrow">Rent collected</span>
+              <h3 style="margin-top: 0.75rem">Revenue by property</h3>
+            </div>
+            <div class="tab-group">
+              <button class="tab active">30d</button>
+              <button class="tab">90d</button>
+              <button class="tab">YTD</button>
+              <button class="tab">All</button>
+            </div>
+          </div>
+
+          <!-- Stacked chart -->
+          <div class="chart-area">
+            <svg class="big-chart" viewBox="0 0 600 220" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="grad" x1="0" x2="0" y1="0" y2="1">
+                  <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.25"/>
+                  <stop offset="100%" stop-color="var(--accent)" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <!-- Grid -->
+              <line x1="0" y1="55" x2="600" y2="55" stroke="var(--line)" stroke-dasharray="2 4"/>
+              <line x1="0" y1="110" x2="600" y2="110" stroke="var(--line)" stroke-dasharray="2 4"/>
+              <line x1="0" y1="165" x2="600" y2="165" stroke="var(--line)" stroke-dasharray="2 4"/>
+              <!-- Area -->
+              <path d="M0,180 C50,160 100,170 150,140 C200,120 250,130 300,100 C350,80 400,90 450,60 C500,50 550,55 600,40 L600,220 L0,220 Z" fill="url(#grad)"/>
+              <!-- Line -->
+              <path d="M0,180 C50,160 100,170 150,140 C200,120 250,130 300,100 C350,80 400,90 450,60 C500,50 550,55 600,40" fill="none" stroke="var(--accent)" stroke-width="2"/>
+              <!-- Dot -->
+              <circle cx="600" cy="40" r="5" fill="var(--bg)" stroke="var(--accent)" stroke-width="2"/>
+            </svg>
+            <div class="chart-axis">
+              <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span>
+            </div>
+          </div>
+
+          <div class="chart-legend">
+            <div><span class="dot dot-accent"></span> Collected · $487,200</div>
+            <div><span class="dot dot-mute"></span> Projected · $501,000</div>
+            <div><span class="dot dot-warn"></span> Outstanding · $13,800</div>
+          </div>
+        </div>
+
+        <!-- RIGHT: Recent activity -->
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <span class="eyebrow">Activity</span>
+              <h3 style="margin-top: 0.75rem">Recent</h3>
+            </div>
+            <button class="btn-ghost btn-ghost-sm">View all →</button>
+          </div>
+          <ul class="activity">
+            <li>
+              <span class="act-dot dot-g"></span>
+              <div>
+                <strong>Rent received · $2,450</strong>
+                <span>128 Linden Pl · Sarah Chen · 12 min ago</span>
+              </div>
+            </li>
+            <li>
+              <span class="act-dot dot-y"></span>
+              <div>
+                <strong>Maintenance request opened</strong>
+                <span>9 Oak Hollow · Kitchen sink leak · 2 hr ago</span>
+              </div>
+            </li>
+            <li>
+              <span class="act-dot dot-accent"></span>
+              <div>
+                <strong>New application received</strong>
+                <span>44 Marigold St · J. Rodriguez · 4 hr ago</span>
+              </div>
+            </li>
+            <li>
+              <span class="act-dot dot-g"></span>
+              <div>
+                <strong>Lease signed</strong>
+                <span>17 Pinecrest Ave · 12-month term · Yesterday</span>
+              </div>
+            </li>
+            <li>
+              <span class="act-dot dot-r"></span>
+              <div>
+                <strong>Rent overdue · $3,200</strong>
+                <span>9 Oak Hollow · 3 days late · Yesterday</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- PAYMENTS TABLE -->
+      <div class="card" style="margin-top: 1.5rem">
+        <div class="card-head">
+          <div>
+            <span class="eyebrow">Rent ledger</span>
+            <h3 style="margin-top: 0.75rem">Payment tracking · by property</h3>
+          </div>
+          <div class="tab-group">
+            <button class="tab active">All</button>
+            <button class="tab">Paid</button>
+            <button class="tab">Pending</button>
+            <button class="tab">Overdue</button>
+          </div>
+        </div>
+
+        <table class="dash-table">
+          <thead>
+            <tr>
+              <th>Property</th>
+              <th>Tenant</th>
+              <th>Due</th>
+              <th>Amount</th>
+              <th>Method</th>
+              <th>Status</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><div class="prop-cell"><div class="prop-thumb"></div><div><strong>128 Linden Pl</strong><span>Unit 2B</span></div></div></td>
+              <td><strong>Sarah Chen</strong></td>
+              <td>Jun 1, 2026</td>
+              <td class="mono">$2,450.00</td>
+              <td>ACH</td>
+              <td><span class="pill pill-ok">Paid</span></td>
+              <td><button class="row-btn">⋯</button></td>
+            </tr>
+            <tr>
+              <td><div class="prop-cell"><div class="prop-thumb t2"></div><div><strong>44 Marigold St</strong><span>Unit 1</span></div></div></td>
+              <td><strong>Marcus Webb</strong></td>
+              <td>Jun 1, 2026</td>
+              <td class="mono">$1,890.00</td>
+              <td>ACH</td>
+              <td><span class="pill pill-ok">Paid</span></td>
+              <td><button class="row-btn">⋯</button></td>
+            </tr>
+            <tr>
+              <td><div class="prop-cell"><div class="prop-thumb t3"></div><div><strong>9 Oak Hollow</strong><span>Single family</span></div></div></td>
+              <td><strong>Devon Pratt</strong></td>
+              <td>Jun 1, 2026</td>
+              <td class="mono">$3,200.00</td>
+              <td>Card</td>
+              <td><span class="pill pill-err">3d overdue</span></td>
+              <td><button class="row-btn">⋯</button></td>
+            </tr>
+            <tr>
+              <td><div class="prop-cell"><div class="prop-thumb t4"></div><div><strong>17 Pinecrest Ave</strong><span>Unit A</span></div></div></td>
+              <td><strong>Tasha Kim</strong></td>
+              <td>Jun 1, 2026</td>
+              <td class="mono">$2,100.00</td>
+              <td>ACH</td>
+              <td><span class="pill pill-ok">Paid</span></td>
+              <td><button class="row-btn">⋯</button></td>
+            </tr>
+            <tr>
+              <td><div class="prop-cell"><div class="prop-thumb t5"></div><div><strong>312 Birchwood Dr</strong><span>Townhome</span></div></div></td>
+              <td><strong>Karen Mwangi</strong></td>
+              <td>Jun 5, 2026</td>
+              <td class="mono">$2,750.00</td>
+              <td>ACH</td>
+              <td><span class="pill pill-warn">Pending</span></td>
+              <td><button class="row-btn">⋯</button></td>
+            </tr>
+            <tr>
+              <td><div class="prop-cell"><div class="prop-thumb t6"></div><div><strong>56 Willow Rd</strong><span>Duplex · A</span></div></div></td>
+              <td><strong>Anthony Reed</strong></td>
+              <td>Jun 1, 2026</td>
+              <td class="mono">$1,650.00</td>
+              <td>ACH</td>
+              <td><span class="pill pill-ok">Paid</span></td>
+              <td><button class="row-btn">⋯</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- MAINTENANCE + PROPERTIES -->
+      <div class="dash-cols" style="margin-top: 1.5rem">
+        <!-- Maintenance -->
+        <div class="card card-lg">
+          <div class="card-head">
+            <div>
+              <span class="eyebrow">Maintenance</span>
+              <h3 style="margin-top: 0.75rem">Open tickets</h3>
+            </div>
+            <button class="btn-ghost btn-ghost-sm">+ New ticket</button>
+          </div>
+          <div class="ticket-list">
+            <div class="ticket">
+              <div class="ticket-l">
+                <div class="ticket-num">#2847</div>
+                <div>
+                  <div class="ticket-h">Kitchen sink leak under cabinet</div>
+                  <div class="ticket-sub">9 Oak Hollow · Devon Pratt · Opened 2hr ago</div>
+                </div>
+              </div>
+              <div class="ticket-r">
+                <span class="pill pill-err">Urgent</span>
+                <span class="vendor">Bayside Plumbing</span>
+              </div>
+            </div>
+            <div class="ticket">
+              <div class="ticket-l">
+                <div class="ticket-num">#2846</div>
+                <div>
+                  <div class="ticket-h">Bedroom window won't latch</div>
+                  <div class="ticket-sub">128 Linden Pl · Sarah Chen · Opened yesterday</div>
+                </div>
+              </div>
+              <div class="ticket-r">
+                <span class="pill pill-warn">In progress</span>
+                <span class="vendor">Hardline Glass</span>
+              </div>
+            </div>
+            <div class="ticket">
+              <div class="ticket-l">
+                <div class="ticket-num">#2845</div>
+                <div>
+                  <div class="ticket-h">HVAC making a clicking noise</div>
+                  <div class="ticket-sub">312 Birchwood Dr · K. Mwangi · 3 days ago</div>
+                </div>
+              </div>
+              <div class="ticket-r">
+                <span class="pill pill-ok">Scheduled</span>
+                <span class="vendor">North Star HVAC</span>
+              </div>
+            </div>
+            <div class="ticket">
+              <div class="ticket-l">
+                <div class="ticket-num">#2844</div>
+                <div>
+                  <div class="ticket-h">Front porch light replacement</div>
+                  <div class="ticket-sub">17 Pinecrest Ave · T. Kim · 4 days ago</div>
+                </div>
+              </div>
+              <div class="ticket-r">
+                <span class="pill pill-ok">Done</span>
+                <span class="vendor">In-house</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Owner protection -->
+        <div class="card card-protect">
+          <div class="card-head">
+            <span class="eyebrow" style="color: rgba(255,255,255,0.5)">Owner protection</span>
+          </div>
+          <div class="protect-num">
+            <div class="protect-shield">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M16 4l11 4v8c0 7-5 12-11 14-6-2-11-7-11-14V8l11-4z"/><path d="m11 16 4 4 7-8"/></svg>
+            </div>
+            <div class="protect-h">
+              <strong>20 units covered</strong>
+              <span>4 units not yet enrolled</span>
+            </div>
+          </div>
+          <div class="protect-stats">
+            <div>
+              <div class="ps-v">$84k</div>
+              <div class="ps-l">Coverage limit</div>
+            </div>
+            <div>
+              <div class="ps-v">$0</div>
+              <div class="ps-l">Claims YTD</div>
+            </div>
+            <div>
+              <div class="ps-v">2</div>
+              <div class="ps-l">Lost-rent guarantees active</div>
+            </div>
+          </div>
+          <button class="btn btn-primary btn-sm protect-cta">Enroll remaining units →</button>
+        </div>
+      </div>
+
+      <!-- LISTINGS / SCREENING ROW -->
+      <div class="dash-cols" style="margin-top: 1.5rem">
+        <!-- Listings -->
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <span class="eyebrow">Listings</span>
+              <h3 style="margin-top: 0.75rem">Advertising performance</h3>
+            </div>
+            <button class="btn-ghost btn-ghost-sm">+ New listing</button>
+          </div>
+          <div class="listing-list">
+            <div class="listing-item">
+              <div class="listing-img" style="background-image: url('https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=400&q=80')"></div>
+              <div class="listing-info">
+                <strong>128 Linden Pl · 2BR / 2BA</strong>
+                <span>Zillow · Trulia · Realtor.com</span>
+              </div>
+              <div class="listing-stats">
+                <div><strong>1,847</strong><span>views</span></div>
+                <div><strong>34</strong><span>inquiries</span></div>
+              </div>
+            </div>
+            <div class="listing-item">
+              <div class="listing-img" style="background-image: url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=400&q=80')"></div>
+              <div class="listing-info">
+                <strong>9 Oak Hollow Ln · 3BR / 2BA</strong>
+                <span>Zillow · Realtor.com</span>
+              </div>
+              <div class="listing-stats">
+                <div><strong>2,210</strong><span>views</span></div>
+                <div><strong>51</strong><span>inquiries</span></div>
+              </div>
+            </div>
+            <div class="listing-item">
+              <div class="listing-img" style="background-image: url('https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?w=400&q=80')"></div>
+              <div class="listing-info">
+                <strong>44 Marigold St · 1BR / 1BA</strong>
+                <span>Off-market draft</span>
+              </div>
+              <div class="listing-stats">
+                <div><strong>—</strong><span>views</span></div>
+                <div><strong>—</strong><span>inquiries</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Screening -->
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <span class="eyebrow">Screening &amp; leasing</span>
+              <h3 style="margin-top: 0.75rem">Applications</h3>
+            </div>
+            <button class="btn-ghost btn-ghost-sm">View pipeline →</button>
+          </div>
+          <div class="app-list">
+            <div class="app-item">
+              <div class="app-avatar">JR</div>
+              <div class="app-info">
+                <strong>Jordan Rodriguez</strong>
+                <span>44 Marigold St · Submitted today</span>
+              </div>
+              <div class="app-score">
+                <div class="score-ring score-92">
+                  <span>92</span>
+                </div>
+              </div>
+            </div>
+            <div class="app-item">
+              <div class="app-avatar">AP</div>
+              <div class="app-info">
+                <strong>Alex Park</strong>
+                <span>128 Linden Pl · 2 days ago</span>
+              </div>
+              <div class="app-score">
+                <div class="score-ring score-87">
+                  <span>87</span>
+                </div>
+              </div>
+            </div>
+            <div class="app-item">
+              <div class="app-avatar">DM</div>
+              <div class="app-info">
+                <strong>Dana Mitchell</strong>
+                <span>9 Oak Hollow · 3 days ago</span>
+              </div>
+              <div class="app-score">
+                <div class="score-ring score-74">
+                  <span>74</span>
+                </div>
+              </div>
+            </div>
+            <div class="app-item">
+              <div class="app-avatar">EW</div>
+              <div class="app-info">
+                <strong>Elijah Watson</strong>
+                <span>17 Pinecrest Ave · 4 days ago</span>
+              </div>
+              <div class="app-score">
+                <div class="score-ring score-65">
+                  <span>65</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>
